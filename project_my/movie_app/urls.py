@@ -11,7 +11,6 @@ router = routers.SimpleRouter()
 router.register(r'favorite',FavoriteViewsets)
 router.register(r'favorite_item',FavoriteItemViewsets)
 
-
 urlpatterns = [
     path('register/', RegisterView.as_view(), name='user_register'),
     path('login/', LoginView.as_view(), name='user_login'),
